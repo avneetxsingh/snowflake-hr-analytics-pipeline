@@ -1,0 +1,15 @@
+test_name,failures,status
+bronze_duplicate_employee_per_file,0,PASS
+bronze_invalid_dates_or_status,0,PASS
+bronze_invalid_employee_id,0,PASS
+bronze_invalid_salary,0,PASS
+gold_current_flag_date_mismatch,0,PASS
+gold_duplicate_surrogate_key,0,PASS
+gold_multiple_current_versions,0,PASS
+gold_nonpositive_validity_interval,0,PASS
+gold_overlapping_versions,0,PASS
+silver_duplicate_business_key,0,PASS
+silver_gold_current_state_mismatch,0,PASS
+silver_invalid_typed_values,0,PASS
+silver_is_empty,0,PASS
+unconsumed_stream_records,0,PASS

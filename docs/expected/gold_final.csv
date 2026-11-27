@@ -1,0 +1,44 @@
+employee_id,first_name,last_name,department,job_title,city,annual_salary,hire_date,employment_status,effective_date,start_date,end_date,is_current,source_file
+1001,Avery,Morgan,Engineering,Software Engineer,Detroit,87500.00,2022-02-02,ACTIVE,2026-11-25,2026-11-25,2026-11-26,False,employees_20261125.csv
+1002,Jordan,Reed,Finance,Financial Analyst,Chicago,74000.00,2023-03-03,ACTIVE,2026-11-25,2026-11-25,2026-11-26,False,employees_20261125.csv
+1003,Taylor,Brooks,HR,HR Specialist,Austin,69500.00,2024-04-04,ACTIVE,2026-11-25,2026-11-25,2026-11-26,False,employees_20261125.csv
+1004,Casey,Bennett,Operations,Operations Analyst,Seattle,74000.00,2025-05-05,ACTIVE,2026-11-25,2026-11-25,2026-11-26,False,employees_20261125.csv
+1005,Riley,Chen,Sales,Account Executive,Atlanta,72000.00,2021-06-06,ACTIVE,2026-11-25,2026-11-25,2026-11-26,False,employees_20261125.csv
+1006,Morgan,Patel,Data,Data Analyst,Boston,78500.00,2022-07-07,ACTIVE,2026-11-25,2026-11-25,,True,employees_20261125.csv
+1007,Alex,Rivera,Engineering,Software Engineer,Detroit,90000.00,2023-08-08,ACTIVE,2026-11-25,2026-11-25,2026-11-27,False,employees_20261125.csv
+1008,Jamie,Nguyen,Finance,Financial Analyst,Chicago,76500.00,2024-09-09,ACTIVE,2026-11-25,2026-11-25,2026-11-27,False,employees_20261125.csv
+1009,Cameron,Ellis,HR,HR Specialist,Austin,72000.00,2025-10-10,ACTIVE,2026-11-25,2026-11-25,2026-11-27,False,employees_20261125.csv
+1010,Drew,Wilson,Operations,Operations Analyst,Seattle,64000.00,2021-11-11,ACTIVE,2026-11-25,2026-11-25,,True,employees_20261125.csv
+1011,Quinn,Park,Sales,Account Executive,Atlanta,74500.00,2022-12-12,ACTIVE,2026-11-25,2026-11-25,,True,employees_20261125.csv
+1012,Sam,Hayes,Data,Data Analyst,Boston,81000.00,2023-01-13,ACTIVE,2026-11-25,2026-11-25,,True,employees_20261125.csv
+1013,Robin,Shah,Engineering,Software Engineer,Detroit,92500.00,2024-02-14,ACTIVE,2026-11-25,2026-11-25,,True,employees_20261125.csv
+1014,Blake,Martin,Finance,Financial Analyst,Chicago,79000.00,2025-03-15,ACTIVE,2026-11-25,2026-11-25,,True,employees_20261125.csv
+1015,Parker,Lee,HR,HR Specialist,Austin,62000.00,2021-04-16,ACTIVE,2026-11-25,2026-11-25,,True,employees_20261125.csv
+1016,Reese,Clark,Operations,Operations Analyst,Seattle,66500.00,2022-05-17,ACTIVE,2026-11-25,2026-11-25,,True,employees_20261125.csv
+1017,Skyler,Wright,Sales,Account Executive,Atlanta,77000.00,2023-06-18,ACTIVE,2026-11-25,2026-11-25,,True,employees_20261125.csv
+1018,Finley,Lopez,Data,Data Analyst,Boston,83500.00,2024-07-19,ACTIVE,2026-11-25,2026-11-25,,True,employees_20261125.csv
+1019,Rowan,Kim,Engineering,Software Engineer,Detroit,95000.00,2025-08-20,ACTIVE,2026-11-25,2026-11-25,,True,employees_20261125.csv
+1020,Emerson,Scott,Finance,Financial Analyst,Chicago,69000.00,2021-09-21,ACTIVE,2026-11-25,2026-11-25,,True,employees_20261125.csv
+1021,Harper,Young,HR,HR Specialist,Austin,64500.00,2022-10-22,ACTIVE,2026-11-25,2026-11-25,,True,employees_20261125.csv
+1022,Logan,Davis,Operations,Operations Analyst,Seattle,69000.00,2023-11-23,ACTIVE,2026-11-25,2026-11-25,,True,employees_20261125.csv
+1023,Sage,Brown,Sales,Account Executive,Atlanta,79500.00,2024-12-24,ACTIVE,2026-11-25,2026-11-25,,True,employees_20261125.csv
+1024,Dakota,Miller,Data,Data Analyst,Boston,86000.00,2025-01-25,ACTIVE,2026-11-25,2026-11-25,,True,employees_20261125.csv
+1025,Charlie,Singh,Engineering,Software Engineer,Detroit,85000.00,2021-02-01,ACTIVE,2026-11-25,2026-11-25,,True,employees_20261125.csv
+1026,Kendall,Garcia,Finance,Financial Analyst,Chicago,71500.00,2022-03-02,ACTIVE,2026-11-25,2026-11-25,,True,employees_20261125.csv
+1027,Marley,Evans,HR,HR Specialist,Austin,67000.00,2023-04-03,ACTIVE,2026-11-25,2026-11-25,,True,employees_20261125.csv
+1028,Jesse,Thomas,Operations,Operations Analyst,Seattle,71500.00,2024-05-04,ACTIVE,2026-11-25,2026-11-25,,True,employees_20261125.csv
+1029,Lane,Allen,Sales,Account Executive,Atlanta,82000.00,2025-06-05,ACTIVE,2026-11-25,2026-11-25,,True,employees_20261125.csv
+1030,Arden,Lewis,Data,Data Analyst,Boston,76000.00,2021-07-06,ACTIVE,2026-11-25,2026-11-25,,True,employees_20261125.csv
+1001,Avery,Morgan,Engineering,Senior Software Engineer,Detroit,100000.00,2022-02-02,ACTIVE,2026-11-26,2026-11-26,2026-11-27,False,employees_20261126.csv
+1002,Jordan,Reed,Finance,Financial Analyst,New York,74000.00,2023-03-03,ACTIVE,2026-11-26,2026-11-26,,True,employees_20261126.csv
+1003,Taylor,Brooks,HR,HR Specialist,Austin,72000.00,2024-04-04,ACTIVE,2026-11-26,2026-11-26,,True,employees_20261126.csv
+1004,Casey,Bennett,Data,Data Analyst,Seattle,74000.00,2025-05-05,ACTIVE,2026-11-26,2026-11-26,,True,employees_20261126.csv
+1005,Riley,Chen,Sales,Account Executive,Denver,72000.00,2021-06-06,ACTIVE,2026-11-26,2026-11-26,,True,employees_20261126.csv
+1031,Ellis,Moore,Engineering,Software Engineer,Detroit,87500.00,2026-11-26,ACTIVE,2026-11-26,2026-11-26,,True,employees_20261126.csv
+1032,Remy,Jackson,Finance,Financial Analyst,Chicago,74000.00,2026-11-26,ACTIVE,2026-11-26,2026-11-26,,True,employees_20261126.csv
+1001,Avery,Morgan,Engineering,Senior Software Engineer,Seattle,100000.00,2022-02-02,ACTIVE,2026-11-27,2026-11-27,,True,employees_20261127.csv
+1007,Alex,Rivera,Engineering,Software Engineer,Detroit,90000.00,2023-08-08,TERMINATED,2026-11-27,2026-11-27,,True,employees_20261127.csv
+1008,Jamie,Nguyen,Finance,Senior Financial Analyst,Chicago,90000.00,2024-09-09,ACTIVE,2026-11-27,2026-11-27,,True,employees_20261127.csv
+1009,Cameron,Ellis,Operations,Operations Analyst,Austin,72000.00,2025-10-10,ACTIVE,2026-11-27,2026-11-27,,True,employees_20261127.csv
+1033,Ari,White,HR,HR Specialist,Austin,69500.00,2026-11-27,ACTIVE,2026-11-27,2026-11-27,,True,employees_20261127.csv
+1034,Noel,Harris,Operations,Operations Analyst,Seattle,74000.00,2026-11-27,ACTIVE,2026-11-27,2026-11-27,,True,employees_20261127.csv

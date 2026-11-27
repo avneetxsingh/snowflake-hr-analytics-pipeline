@@ -1,0 +1,9 @@
+metric,actual,expected,status
+active_employees,33,33,PASS
+annual_payroll_as_of_2026_11_25_usd,2290000.00,2290000.00,PASS
+bronze_rows,46,46,PASS
+current_annual_payroll_usd,2533500.00,2533500.00,PASS
+gold_current_versions,34,34,PASS
+gold_expired_versions,9,9,PASS
+gold_versions,43,43,PASS
+silver_rows,34,34,PASS

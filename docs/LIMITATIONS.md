@@ -1,0 +1,14 @@
+# Limitations and next steps
+
+This is a small, single-source portfolio pipeline with a demonstrated three-batch outcome. It has not been benchmarked for production scale.
+
+1. **Chronological, one-batch-at-a-time contract.** The view chooses the latest employee record across Bronze and the stream exposes net changes. Coalescing multiple updates before each Gold consumption can lose intermediate history. A production event log or batch ledger would support finer replay.
+2. **Late corrections and same-day changes.** Older effective dates are not used to rewrite existing history. Equal-date changes can create zero-length intervals; DATE validity cannot express multiple intraday states. Add source sequence IDs, timestamps, and a correction policy before supporting those cases.
+3. **Type 1 effective-date watermark.** Unchanged newer source rows do not update Silver's effective date. Therefore it represents the last business change, not the last observation. The accumulated latest-record view helps for retained Bronze data, but this should not be marketed as a general source-watermark design.
+4. **COPY retention and immutable filenames.** COPY load metadata is finite. Renamed, modified, or very old replayed files can require explicit reconciliation. No permanent exactly-once claim is made.
+5. **Quality reporting is separate from orchestration.** Invalid rows are retained in Bronze but filtered from Silver. The quality SQL reports violations; it does not fail the task graph automatically or populate a quarantine table. Add alerting and quality gates for operational use.
+6. **Stream retention and concurrent consumers.** A stale stream or offset reset can lose the change window. One Gold consumer owns this stream. A production runbook should monitor staleness and failed graphs.
+7. **Constraints and ownership.** Primary keys on these standard Snowflake tables are informational. Quality tests enforce expectations diagnostically. Production deployment needs dedicated roles instead of broad administrator execution.
+8. **Delete semantics.** Missing incremental records are not deletes. Business terminations remain current Gold rows. Physical DELETE history is closed on processing date and is not validated by the bundled demo batches.
+9. **Performance and cost.** Bronze is rescanned by the view, task polling can resume compute even when no new file arrives, and a two-minute schedule may be excessive for real HR batch frequency. No throughput, latency SLO, cost-savings, or scale measurements are claimed.
+10. **Deployment evidence.** Existing live tables and validation queries are evidence for this account's outcome. The packaged definitions have not been redeployed end-to-end in a clean account. Sustained scheduled operation, failure injection, rollback recovery, and physical-delete scenarios remain additional tests.

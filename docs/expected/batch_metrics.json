@@ -1,0 +1,47 @@
+{
+  "engine": "local_reference_model_not_snowflake",
+  "batches": [
+    {
+      "batch": "employees_20261125",
+      "new": 30,
+      "changed": 0,
+      "unchanged": 0,
+      "replayed": false,
+      "bronze_rows": 30,
+      "silver_rows": 30,
+      "gold_versions": 30,
+      "gold_current_versions": 30,
+      "gold_expired_versions": 0,
+      "active_employees": 30,
+      "current_annual_payroll_usd": "2290000.00"
+    },
+    {
+      "batch": "employees_20261126",
+      "new": 2,
+      "changed": 5,
+      "unchanged": 1,
+      "replayed": false,
+      "bronze_rows": 38,
+      "silver_rows": 32,
+      "gold_versions": 37,
+      "gold_current_versions": 32,
+      "gold_expired_versions": 5,
+      "active_employees": 32,
+      "current_annual_payroll_usd": "2466500.00"
+    },
+    {
+      "batch": "employees_20261127",
+      "new": 2,
+      "changed": 4,
+      "unchanged": 2,
+      "replayed": false,
+      "bronze_rows": 46,
+      "silver_rows": 34,
+      "gold_versions": 43,
+      "gold_current_versions": 34,
+      "gold_expired_versions": 9,
+      "active_employees": 33,
+      "current_annual_payroll_usd": "2533500.00"
+    }
+  ]
+}

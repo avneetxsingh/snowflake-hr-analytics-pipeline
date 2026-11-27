@@ -228,3 +228,8 @@ __marimo__/
 !.env.example
 *.env
 .rendered/
+
+# Private key material
+*.pem
+*.key
+*.p8
