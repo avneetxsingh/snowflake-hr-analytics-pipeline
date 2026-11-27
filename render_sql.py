@@ -1,14 +1,11 @@
-"""Render the two SQL templates from a local .env file; never execute SQL."""
+"""Render numbered SQL templates from a local .env file; never execute SQL."""
 
 from pathlib import Path
 import re
 from uuid import UUID
 
 ROOT = Path(__file__).resolve().parent
-FILES = (
-    "01_database_and_storage_integration.sql",
-    "02_file_format_stage_and_validation.sql",
-)
+FILES = tuple(sorted((ROOT / "sql").glob("[0-9][0-9]_*.sql")))
 
 
 def main():
@@ -32,19 +29,21 @@ def main():
 
     replacements = {"AZURE_TENANT_ID": tenant, "AZURE_STORAGE_URL": storage_url}
     rendered = {}
-    for filename in FILES:
-        sql = (ROOT / filename).read_text(encoding="utf-8")
+    for source in FILES:
+        sql = source.read_text(encoding="utf-8")
         for key, value in replacements.items():
             sql = sql.replace("{{" + key + "}}", value)
         if re.search(r"\{\{.*?\}\}", sql):
             raise ValueError("Unresolved SQL template placeholder")
-        rendered[filename] = sql
+        rendered[source.relative_to(ROOT)] = sql
 
     output = ROOT / ".rendered"
     output.mkdir(exist_ok=True)
     for filename, sql in rendered.items():
-        (output / filename).write_text(sql, encoding="utf-8")
-    print("Rendered two SQL files in .rendered/. No SQL was executed.")
+        destination = output / filename
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        destination.write_text(sql, encoding="utf-8")
+    print(f"Rendered {len(rendered)} SQL files in .rendered/sql/. No SQL was executed.")
 
 
 if __name__ == "__main__":
